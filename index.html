@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="hero-section">
+        <h1>Simple Pricing !</h1>
+        <p>The most advances customer support tools with a simple ans affordable pricing. And you can always try for 30
+            days, free!</p>
+    </div>
+
+    <div class="cards-container">
+
+        <div onclick="selectCard(this)" class="pricing-card">
+            <div class="card-header">BASIC</div>
+            <div class="card-body">
+                <h2 class="price">$4<span>/month</span></h2>
+                <ul class="features">
+                    <li>10 Projects</li>
+                    <li>10 Pages</li>
+                    <li>100 Mb Disk Space</li>
+                </ul>
+                <button onclick="buyNow(event, 'Basic')" class="btn-buy">BUY NOW</button>
+            </div>
+        </div>
+
+        <div div onclick="selectCard(this)" class="pricing-card">
+            <div class="card-header">STANDARD</div>
+            <div class="card-body">
+                <h2 class="price">$8<span>/month</span></h2>
+                <ul class="features">
+                    <li>20 Projects</li>
+                    <li>20 Pages</li>
+                    <li>200 Mb Disk Space</li>
+                </ul>
+                <button onclick="buyNow(event, 'Standard')" class="btn-buy">BUY NOW</button>
+            </div>
+        </div>
+
+        <div div onclick="selectCard(this)" class="pricing-card">
+            <div class="card-header">ADVANCED</div>
+            <div class="card-body">
+                <h2 class="price">$12<span>/month</span></h2>
+                <ul class="features">
+                    <li>40 Projects</li>
+                    <li>40 Pages</li>
+                    <li>400 Mb Disk Space</li>
+                </ul>
+                <button onclick="buyNow(event, 'Advanced')" class="btn-buy">BUY NOW</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-section">
+        <div>
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How does the free trial work?</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. curabitur sodales, sapien nec faucibus
+                        lacinia,
+                        ex magna tincidunt nunc, eget ultrices arcu lorem eget mauris.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can i cancel any time?</h3>
+                    <p>Aliquam erat volutpat. Nulla facilisi. Sed euismod, nunc sit amet aliquam lacinia, nisl nisl
+                        aliquam
+                        nunc,
+                        eget ultrices nisl nisl eget nisl.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function selectCard(card) {
+            const cards = document.querySelectorAll('.pricing-card');
+            cards.forEach(c => c.classList.remove('selected'));
+            card.classList.add('selected');
+        }
+
+        function buyNow(event, plan) {
+            event.stopPropagation();
+            alert(`You have selected the ${plan} plan!`);
+        }
+    </script>
+</body>
+
+</html>
